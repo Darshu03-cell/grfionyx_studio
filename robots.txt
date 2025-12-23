@@ -1,0 +1,27 @@
+# Grafionyx Studio - robots.txt
+# SEO Optimization for Search Engines
+
+User-agent: *
+Allow: /
+Disallow: /includes/
+Disallow: /logs/
+Disallow: /assets/
+Allow: /assets/css/
+Allow: /assets/js/
+Allow: /assets/images/
+Disallow: /*.php$
+Disallow: /*?*
+Disallow: /?*
+
+# Specific search engines
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+# Crawl delay
+Crawl-delay: 1
+
+# Sitemap location
+Sitemap: https://www.grafionyx.com/sitemap.xml
